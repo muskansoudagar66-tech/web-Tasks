@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+   
+    ------------------- Universal --------------------------
+   <style>
+        * {
+            color:white;
+            background-color:powderblue;
+        }
+    </style>
+</head>
+<body>
+   <h1>This is Muskan!!!</h1>
+   <u>underline</u>
+   <i>italic</i>
+   <h1>This is Muskan!!!</h1>
+   <h1> This is Muskan!!!</h1>
+   <h1>This is Muskan!!!</h1>
+   <h1> This is Muskan!!!</h1>
+</body>
+</html>
+---------------------------Grouping----------------------------
+<style>
+    h1,u,i{
+        color:white;
+            background-color:deeppink;
+
+    }
+</style>
+</head>
+<body>
+   <h1>This is Muskan!!!</h1>
+   <u>underline</u>
+   <i>italic</i>
+   <h1>This is Muskan!!!</h1>
+   <h1> This is Muskan!!!</h1>
+   <h1>This is Muskan!!!</h1>
+   <h1> This is Muskan!!!</h1>
+</body>
+</html>
+
+--------------------tag----------------------------
+<style>
+    h1{
+
+        color:white
+         background-color: deeppink;
+    }
+     u{
+         background-color:purple;
+    }
+     i{
+         background-color:palegreen;
+    }
+
+</style>
+</head>
+<body>
+   <h1>This is Muskan!!!</h1>
+   <u>underline</u>
+   <i>italic</i>
+   <h1>This is Muskan!!!</h1>
+   <h1> This is Muskan!!!</h1>
+   <h1>This is Muskan!!!</h1>
+   <h1> This is Muskan!!!</h1>
+</body>
+</html>
+
+------------------class-----------------------
+<style>
+    .heading{
+        color:deeppink;
+            background-color:powderblue;
+
+    }
+</style>
+</head>
+<body>
+   <h1> Hii This is Muskan!!!</h1>
+   <h1 class="heading">  Hii This is Muskan!!!</h1>
+   <h1> Hii This is Muskan!!!</h1>
+   <h1 class="heading"> Hii This is Muskan!!!</h1>
+   <h1> Hii This is Muskan!!!</h1>
+</body>
+</html>
+
+------------------id-----------------------
+<style>
+    #heading{
+        color:white;
+            background-color:goldenrod;
+
+    }
+</style>
+</head>
+<body>
+   <h1> Hii This is Muskan!!!</h1>
+   <h1 id="heading">  Hii This is Muskan!!!</h1>
+   <h1> Hii This is Muskan!!!</h1>
+   <h1 > Hii This is Muskan!!!</h1>
+   <h1> Hii This is Muskan!!!</h1>
+</body>
+</html>
+
+                        COMBINATOR  SELECTORS
+
+  
+    ------------------Descendant (space)-----------------------
+    <style>
+        div h1{
+            background-color: powderblue;
+            color: deeppink;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Akbar</h1>
+        <h1>mehboob bi</h1>
+        <span>
+            <h1>Chand soudagar</h1>
+        </span>
+    </div>
+</body>
+</html>
+
+------------------Child(>)-----------------------
+    <style>
+        div>h1{
+            background-color: powderblue;
+            color: deeppink;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Akbar</h1>
+        <h1>mehboob bi</h1>
+        <span>
+            <h1>Chand soudagar</h1>
+        </span>
+    </div>
+</body>
+</html>
+
+
+------------------Adjacent sibling(+)-----------------------
+    <style>
+        div+h1{
+            background-color: powderblue;
+            color: deeppink;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Akbar</h1>
+        <h1>mehboob bi</h1>
+    </div>
+    <h1>Chand soudagar</h1>
+</body>
+</html>
+
+-----------------General sibling(~)-----------------------
+
+   <style>
+        div~h1{
+            background-color: powderblue;
+            color: deeppink;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <h1>Akbar</h1>
+        <h1>mehboob bi</h1>
+    </div>
+    <u>underline</u>
+    <i>italic</i>
+    <h1>Chand soudagar</h1>
+    <h1>Nawaz</h1>
+    <h1>Mehboob</h1>
+</body>
+</html>
+-----------------pseudo-class selector-----------------------
+-----------------Dynamic pseuo class ----------------------
+<style>
+    a:link{
+        color: deeppink;
+    }
+    a:visited{
+        color: green;
+    }
+    a:active{
+        color: goldenrod;
+    }
+    a:hover{
+        cursor:-webkit-grab;
+    }
+</style>
+</head>
+<body>
+    <a href="https://www.BMW.com"><br><br>SuperCar</a>
+</body>
+</html>
+
+<style>
+    h1:first-child{
+        background-color:deeppink;
+        color:white;
+    }
+</style>
+</head>
+<body>
+  <div>
+    <h1>Heading1</h1>
+     <h1>Heading2</h1>
+      <h1>Heading3</h1>
+       <h1>Heading4</h1>
+
+  </div>
+</body>
+</html>
+
+<style>
+    h1:last-child{
+        background-color:deeppink;
+        color:white;
+    }
+</style>
+</head>
+<body>
+  <div>
+    <h1>Heading1</h1>
+     <h1>Heading2</h1>
+      <h1>Heading3</h1>
+       <h1>Heading4</h1>
+
+  </div>
+</body>
+</html>
+
+<style>
+    h1:nth-child(5)
+    {
+        background-color:deeppink;
+        color:white;
+    }
+</style>
+</head>
+<body>
+  <div>
+    <h1>Heading1</h1>
+     <h1>Heading2</h1>
+      <h1>Heading3</h1>
+       <h1>Heading4</h1>
+       <h1>Heading5</h1>
+     <h1>Heading6</h1>
+      <h1>Heading7</h1>
+       <h1>Heading8</h1>
+
+  </div>
+</body>
+</html>
+
+<style>
+    h1:last-of-type
+    {
+        background-color:deeppink;
+        color:white;
+    }
+</style>
+</head>
+<body>
+  <div>
+    <h1>Heading1</h1>
+     <h1>Heading2</h1>
+      <h1>Heading3</h1>
+       <h1>Heading4</h1>
+       <h1>Heading5</h1>
+     <h1>Heading6</h1>
+      <h1>Heading7</h1>
+       <h1>Heading8</h1>
+
+  </div>
+</body>
+</html>

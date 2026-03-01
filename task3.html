@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset{
+            width:auto;
+            background-color: lightgrey;
+            color:black;
+        }
+        input{
+            border:2px,solid ,black;
+        }
+        
+        button{
+            background-color:lightseagreen;
+            border:2px,solid,black
+        }
+
+        textarea{
+           border:2px,solid,black;
+
+        }
+        
+    </style>
+</head>
+<body>
+ 
+ <fieldset>
+<table cellspacing="2" callpadding="2">
+   
+    <tr >
+        <td><label for="FullName"> FullName</label></td>
+        <td><input type="text" id="FullName"/> (max 20 char a-z and A-Z)</td>
+    </tr>
+    <tr >
+        <td><label for="LastName"> LastName</label></td>
+       <td> <input type="text" id="LastName"/> (max 20 char a-z and A-Z)</td>
+    </tr>
+    <tr >
+        <td> <label FOR="Date of Birth"> Date of Birth </label></td>
+        <td><select>
+            <option value="1" selected>1</option>
+             <option value="2">2</option>
+              
+        </select>
+        <select>
+            <option value="January" selected>January</option>
+             <option value="Feb">Feb</option>
+              
+        </select>
+        <select>
+            <option value="2001" selected>2001</option>
+             <option value="2002">2002</option>
+            
+        </select></td>
+        
+    </tr>
+    <tr >
+        <td>  <radio>
+            <label for="gender">Gender</label></td>
+            <td> Male<input type="radio" name="Gender"/>
+            Female<input type="radio" name="Gender"/>
+        </radio></td>
+    </tr>
+    <tr >
+        <td> <label for="EMAIL ID"> EMAIL ID</label></td>
+        <td> <input type="email" id="EMAIL ID"/></td>
+    </tr>
+    <tr >
+        <td><label for="MOBILE NO">MOBILE<BR> NO</label></td>
+        <td> <input type="number" id="MOBILE NO"/></td>
+    </tr>
+    <tr >
+        <td><label for="ADDRESS"> ADDRESS</label></td>
+        <td> <textarea id="ADDRESS"></textarea> </td>
+    </tr>
+    <tr >
+        <td><label for="CITY">CITY</label></td>
+        <td><INPUT type="text" id="CITY"/></td>
+    </tr>
+    <tr>
+        <td>
+        </td>
+        <td></td>
+    </tr>
+      <tr >
+        <td> <label for="PINCODE" >PINCODE</label>
+        </td>
+        <td><INPUT TYPE="number" id="PINCODE"/> (6 digit number)</td>
+    </tr>
+      <tr >
+        <td><label FOR="EMAIL ID">EMAIL ID</label>
+        </td>
+        <td> <input type="email" id="EMAIL ID" /></td>
+    </tr>
+      <tr >
+        <td><label for="state" > STATE</label>
+        </td>
+        <td>  <input type="text" id="state"/></td>
+    </tr>
+    <tr >
+        <td> <label for="COUNTRY">COUNTRY</label></td>
+        <td><input type="text" id="COUNTRY"/></td>
+    </tr>
+    <tr >
+                <td>HOBBIES</td>
+                <TD id="heading"><input type="checkbox"/> Drawing <input type="checkbox"/>Singing  <input type="checkbox"/> Dancing</TD>
+            </tr>
+            <tr >
+                <td ></td>
+                <td><input type="checkbox"/>Others<input type="text"/></td>
+            </tr>
+            <table>
+            <tr>
+                <td rowspan="7">Qualification</td>
+            </tr>
+        
+              <tr >
+                
+                <td>sl.no</td>
+                <td>Examination</td>
+              <td>Board</td>
+              <td>Percentage</td>
+               <td>Year of Pass</td>
+            </tr>
+              <tr >
+                
+             <td>01</td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+            </tr>
+              <tr >
+                
+                <td>02</td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+            </tr>
+              <tr >
+                
+                 <td>03</td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+            </tr>
+               <tr>
+               
+                 <td>04</td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+                <td><input type="text"/></td>
+            </tr>
+            </table>
+            <table>
+         <tr >
+            <td colspan="2"><label>COURSES<BR>APPLIED<BR>FOR</label></td>
+            <td> <input type="checkbox"/>BCA</td><td><input type="checkbox"/>B.com</td><td><input type="checkbox"/>B.sc</td><td><input type="checkbox"/>B.A</td>
+         </tr>
+         <tr >
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+             <td></td>
+              <td></td>
+               <td></td>
+                <td></td>
+            <td><button>Submit</button></td>
+             <td><button>Cancel</button></td>
+         </tr>
+         </table>
+    
+</table>
+</fieldset>
+
+
+</body>
+</html>
